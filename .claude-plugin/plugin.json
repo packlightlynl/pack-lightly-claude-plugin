@@ -9,7 +9,21 @@
     "url": "https://pack-lightly.com/"
   },
   "homepage": "https://pack-lightly.com/claude-plugin/",
+  "privacyPolicyUrl": "https://pack-lightly.com/privacy-policy/",
+  "documentationUrl": "https://pack-lightly.com/claude-plugin/",
+  "supportUrl": "https://github.com/packlightlynl/pack-lightly-claude-plugin/issues",
+  "termsOfServiceUrl": "https://pack-lightly.com/terms-and-conditions/",
   "repository": "https://github.com/packlightlynl/pack-lightly-claude-plugin",
   "license": "MIT",
-  "keywords": ["travel", "trip planning", "visa", "itinerary", "climate", "packing", "backpacking", "schengen"]
+  "keywords": [
+    "travel",
+    "trip planning",
+    "visa",
+    "itinerary",
+    "climate",
+    "packing",
+    "backpacking",
+    "schengen"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
