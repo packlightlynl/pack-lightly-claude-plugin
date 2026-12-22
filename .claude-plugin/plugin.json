@@ -1,0 +1,15 @@
+{
+  "name": "pack-lightly",
+  "displayName": "Pack Lightly",
+  "version": "1.0.0",
+  "description": "Plan a trip on data for 146 countries: where to go by month and passport, climate, country briefings, entry rules across a whole route, a day-by-day route and a dated prep checklist.",
+  "author": {
+    "name": "Wouter van Kemenade (Pack Lightly)",
+    "email": "info@pack-lightly.com",
+    "url": "https://pack-lightly.com/"
+  },
+  "homepage": "https://pack-lightly.com/claude-plugin/",
+  "repository": "https://github.com/packlightlynl/pack-lightly-claude-plugin",
+  "license": "MIT",
+  "keywords": ["travel", "trip planning", "visa", "itinerary", "climate", "packing", "backpacking", "schengen"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pack-lightly": {
+      "type": "http",
+      "url": "https://mcp.pack-lightly.com/claude/mcp"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "pack-lightly",
+  "owner": {
+    "name": "Pack Lightly",
+    "email": "info@pack-lightly.com"
+  },
+  "metadata": {
+    "description": "Pack Lightly trip planning for Claude: destinations, climate, entry rules, routes and prep checklists."
+  },
+  "plugins": [
+    {
+      "name": "pack-lightly",
+      "source": "./",
+      "description": "Plan a trip on data for 146 countries: where to go by month and passport, climate, country briefings, entry rules across a whole route, a day-by-day route and a dated prep checklist.",
+      "version": "1.0.0"
+    }
+  ]
+}
