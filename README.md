@@ -9,6 +9,8 @@ Plan a trip in Claude on structured travel data for 146 countries, instead of on
 
 Pack Lightly is an independent, multilingual travel planning site ([pack-lightly.com](https://pack-lightly.com/)). This plugin connects Claude to the same data and planning engine that runs the Pack Lightly tools and trip planner.
 
+> **Not legal or immigration advice.** Visa, entry and health answers are general travel information, not professional advice about your own situation. Confirm the rules for your passport with the official source or the embassy of your destination before you book or travel.
+
 ## What you get
 
 **Seven read-only tools** (remote MCP server, no account needed):
@@ -61,6 +63,7 @@ In Claude on the web, desktop and mobile, the tools show interactive cards in th
 - Privacy policy: https://pack-lightly.com/privacy-policy/
 
 **Limits**
+- Not legal, immigration or medical advice: the answers are general travel information.
 - Every answer carries the date its data was last updated. Visa, health and safety rules change: confirm them with the official source linked in the answer before you book.
 - Climate figures come from one reference point per country, so highlands, deserts or rainforest can differ.
 - Budgets are typical daily costs per travel style, not quotes.

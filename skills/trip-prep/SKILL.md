@@ -44,5 +44,6 @@ Add these inputs when you have them:
 ## Health and safety answers
 
 - Vaccination and malaria information is a starting point for a conversation with a travel clinic, not a replacement for it. Say so when health comes up.
+- The visa task and the entry check are general travel information, not legal or immigration advice. Say so in one plain line when the checklist covers a visa.
 - Safety summaries come from government travel advice. Pass on the official source link the result gives, and the date the data was last updated.
 - When a result says to check the official source because the data is over a year old, put that sentence in the answer.

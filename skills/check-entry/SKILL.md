@@ -40,6 +40,7 @@ Call `check_entry_requirements` with the stops, the passport and, if known, the 
 
 ## Limits to state honestly
 
+- **Not legal or immigration advice.** The result is general travel information, not professional advice about the traveller's own status. Say so in every answer about visas or entry, in one plain line in the traveller's language, for example: "This is general travel information, not legal or immigration advice."
 - Visa status is indicative. Rules change, sometimes at short notice. Every answer should point to the official source from the result before the traveller books.
 - The data does not cover work, study or long-stay visas, and it does not cover dual nationality cases. Say so and point to the embassy of the destination.
 - When the tool has no data for a passport and country, say that plainly. Do not answer from memory.

@@ -48,5 +48,5 @@ It names the strongest country per point and does not crown a winner. Explain th
 ## Keep it honest
 
 - Climate comes from one reference point per country. In countries with highlands, deserts or rainforest, the weather can differ a lot by region.
-- Visa status is indicative. For anything beyond a first impression, run the `check-entry` flow.
+- Visa status is indicative and general travel information, not legal or immigration advice. For anything beyond a first impression, run the `check-entry` flow.
 - Budgets are typical daily costs per travel style, not prices for a specific trip.
